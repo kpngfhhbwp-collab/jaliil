@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#050807">
+<title>ABDJALIL.exe — Birthday Protocol</title>
+<style>
+:root{--bg:#050807;--panel:#0a1210;--green:#57ff9a;--muted:#8aa99a;--line:#173c2b;--white:#eafff1}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% -20%,#123b28 0%,#07100c 42%,#030504 100%);color:var(--white);font-family:Consolas,Monaco,"Courier New",monospace;min-height:100vh;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,transparent 0 3px,rgba(0,0,0,.14) 4px 5px);opacity:.35;z-index:5}
+.wrap{width:min(920px,92%);margin:0 auto;padding:34px 0 70px}
+.top{display:flex;justify-content:space-between;gap:12px;align-items:center;color:var(--muted);font-size:12px;letter-spacing:1.5px}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green);margin-right:8px}
+.hero{text-align:center;padding:72px 10px 38px}
+.kicker{color:var(--green);font-size:12px;letter-spacing:4px}
+h1{font-size:clamp(34px,8vw,72px);line-height:1;margin:18px 0 12px;text-shadow:0 0 24px #28ff8055;letter-spacing:-3px}
+h1 span{color:var(--green)}
+.sub{color:var(--muted);font-size:14px;line-height:1.8}
+.panel{background:linear-gradient(145deg,#0b1711ee,#07100cee);border:1px solid var(--line);border-radius:14px;padding:22px;margin:18px 0;box-shadow:0 15px 50px #0008, inset 0 0 30px #1cff7710}
+.panel-head{display:flex;justify-content:space-between;gap:10px;color:var(--green);font-size:12px;letter-spacing:1px;border-bottom:1px solid var(--line);padding-bottom:13px;margin-bottom:16px}
+.terminal{min-height:190px;color:#b8d9c4;font-size:13px;line-height:1.9;white-space:pre-wrap}
+.prompt{color:var(--green)}
+button{font:inherit;cursor:pointer;background:#0d2117;color:var(--green);border:1px solid #2a8050;border-radius:7px;padding:12px 17px;transition:.2s}
+button:hover{background:#153b27;box-shadow:0 0 18px #42ff8a35;transform:translateY(-1px)}
+button:disabled{opacity:.45;cursor:not-allowed;transform:none}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.hidden{display:none!important}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.file{border:1px solid var(--line);border-radius:9px;padding:16px;background:#07100c;cursor:pointer;transition:.2s}
+.file:hover{border-color:var(--green);transform:translateY(-2px)}
+.file b{display:block;color:var(--green);font-size:14px;margin-bottom:8px}
+.file small{color:var(--muted);line-height:1.5}
+.message{font-size:15px;line-height:2;color:#d9f8e4}
+.message strong{color:var(--green)}
+.quiz-option{display:block;width:100%;text-align:left;margin:9px 0;color:var(--white)}
+.quiz-option.correct{border-color:var(--green);background:#123b25}
+.footer{text-align:center;color:#557465;font-size:11px;margin-top:38px;letter-spacing:1px}
+.blink{animation:blink 1s steps(2,start) infinite}
+@keyframes blink{to{visibility:hidden}}
+@media(max-width:560px){.hero{padding-top:55px}.panel{padding:17px}.top{font-size:10px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><div><span class="dot"></span>SECURE CONNECTION</div><div>BUILD 19.12 // BIRTHDAY MODE</div></div>
+  <header class="hero">
+    <div class="kicker">[ A VERY IMPORTANT SYSTEM ALERT ]</div>
+    <h1>ABDJALIL<span>.exe</span></h1>
+    <div class="sub">A birthday protocol has been detected.<br>Only one user is authorized to open it.</div>
+  </header>
+
+  <section class="panel">
+    <div class="panel-head"><span>root@birthday:~# access</span><span>STATUS: <span style="color:var(--green)">ONLINE</span></span></div>
+    <div class="terminal" id="terminal"><span class="prompt">guest@system:~$</span> Initializing birthday protocol...<br><span class="prompt">[ OK ]</span> Loading Abduljalil profile...<br><span class="prompt">[ OK ]</span> Detecting Python enthusiast...<br><span class="prompt">[ !! ]</span> Warning: one year older. Still not bug-free.<br><br>Click below to continue<span class="blink">_</span></div>
+    <div class="actions"><button id="startBtn">./run_birthday.sh</button><button id="soundBtn" aria-pressed="false">♫ Enable sound</button></div>
+  </section>
+
+  <section class="panel hidden" id="files">
+    <div class="panel-head"><span> /home/abduljalil/secret_files </span><span>3 FILES FOUND</span></div>
+    <div class="grid">
+      <div class="file" data-open="profile"><b>📄 profile.py</b><small>Some highly classified facts about the birthday human.</small></div>
+      <div class="file" data-open="challenge"><b>⌁ python_challenge.py</b><small>A tiny test. Don't worry, it's easier than debugging.</small></div>
+      <div class="file" data-open="message"><b>💌 final_message.txt</b><small>Encrypted. Unlock the other files first.</small></div>
+    </div>
+    <div id="fileContent" class="panel hidden" style="margin:18px 0 0"></div>
+  </section>
+
+  <section class="panel hidden" id="finalPanel">
+    <div class="panel-head"><span>ACCESS GRANTED // FINAL MESSAGE</span><span>♥</span></div>
+    <div class="message">
+      Hey Abduljalil.exe 👀<br><br>
+      Happy birthdayyy!! 🎂<br><br>
+      I hope your new version comes with fewer bugs, more success, unlimited happiness… and maybe a little more attention to me. 🤭<br><br>
+      Anyway, you're one of my favorite humans (don't let that get to your head).<br><br>
+      Enjoy your day, <strong>Python boy</strong>. 🐍💚
+    </div>
+    <div class="actions"><button id="againBtn">↻ Run the good vibes again</button></div>
+  </section>
+  <div class="footer">MADE WITH <span style="color:var(--green)">♥</span> AND A QUESTIONABLE AMOUNT OF CODE // END OF TRANSMISSION</div>
+</div>
+<script>
+const $ = id => document.getElementById(id);
+let opened = new Set(), challengeDone = false, audioOn = false, audioCtx;
+const terminal = $('terminal');
+function typeLines(lines, target){
+  target.innerHTML='';
+  let i=0;
+  function next(){
+    if(i>=lines.length){target.innerHTML+='<span class="blink">_</span>';return;}
+    const line=document.createElement('div'); line.textContent=lines[i++];
+    target.appendChild(line); setTimeout(next,420);
+  } next();
+}
+$('startBtn').addEventListener('click',()=>{
+  $('startBtn').disabled=true;
+  typeLines(['guest@system:~$ ./run_birthday.sh','Connecting to Abduljalil...','Identity confirmed: PYTHON ENTHUSIAST','Birthday status: LEVEL UP!','Security check: too cool to be ordinary.','Opening secret directory...'],terminal);
+  setTimeout(()=>$('files').classList.remove('hidden'),2900);
+  beep(660); setTimeout(()=>beep(880),180);
+});
+function beep(freq=660){
+  if(!audioOn)return;
+  try{audioCtx=audioCtx||new (window.AudioContext||window.webkitAudioContext)();const o=audioCtx.createOscillator(),g=audioCtx.createGain();o.frequency.value=freq;o.type='sine';g.gain.value=.035;o.connect(g);g.connect(audioCtx.destination);o.start();o.stop(audioCtx.currentTime+.12)}catch(e){}
+}
+$('soundBtn').addEventListener('click',()=>{audioOn=!audioOn;$('soundBtn').textContent=audioOn?'♫ Sound enabled':'♫ Enable sound';$('soundBtn').setAttribute('aria-pressed',audioOn);beep(740)});
+document.querySelectorAll('.file').forEach(el=>el.addEventListener('click',()=>openFile(el.dataset.open)));
+function openFile(which){
+ const box=$('fileContent');box.classList.remove('hidden');
+ if(which==='profile'){
+   opened.add('profile');
+   box.innerHTML='<div class="panel-head"><span>profile.py</span><span>READ ONLY</span></div><div class="message"><span class="prompt">class</span> Abduljalil:<br>&nbsp;&nbsp;language = "Python 🐍"<br>&nbsp;&nbsp;status = "legend in progress"<br>&nbsp;&nbsp;bugs = "still under investigation"<br>&nbsp;&nbsp;birthday = "TODAY 🎉"<br><br><strong>Note:</strong> System analysis confirms: dangerously good at being himself.</div>';
+ }else if(which==='challenge'){
+   box.innerHTML='<div class="panel-head"><span>python_challenge.py</span><span>QUICK TEST</span></div><div class="message">What does this Python code print?<br><br><code>print("Happy " + "Birthday!")</code></div><button class="quiz-option" data-answer="no">A) HappyBirthday</button><button class="quiz-option" data-answer="yes">B) Happy Birthday!</button><button class="quiz-option" data-answer="no">C) SyntaxError (classic)</button><div id="quizResult" class="sub" style="margin-top:12px"></div>';
+   box.querySelectorAll('[data-answer]').forEach(btn=>btn.addEventListener('click',()=>{if(btn.dataset.answer==='yes'){challengeDone=true;opened.add('challenge');$('quizResult').textContent='Correct! Even your birthday deserves perfect output. ✓';beep(880)}else{$('quizResult').textContent='Nope. Try again, Python legend 😌';beep(220)}updateFinal()}));
+ }else{
+   if(opened.size<2){box.innerHTML='<div class="message">🔒 ACCESS DENIED: Open profile.py and solve python_challenge.py first.</div>';return;}
+   opened.add('message');
+   box.innerHTML='<div class="panel-head"><span>final_message.txt</span><span>DECRYPTED</span></div><div class="message">Decryption successful. Scroll down for your birthday message. 💚</div>';
+   $('finalPanel').classList.remove('hidden');
+   $('finalPanel').scrollIntoView({behavior:'smooth',block:'center'});
+ }
+ updateFinal();
+}
+function updateFinal(){}
+$('againBtn').addEventListener('click',()=>{window.scrollTo({top:0,behavior:'smooth'});beep(880)});
+</script>
+</body>
+</html>
